@@ -2,7 +2,7 @@
 
 I am an electronics and telecommunications engineer with 4 years of experience in trade compliance at Amazon, now building hands-on skills in Governance, Risk and Compliance (GRC) and information security.
 
-This repository holds my portfolio projects. All projects use a fictional company, NimbusDesk S.L., unless stated otherwise.
+This repository holds my portfolio projects. Project 01 uses NimbusDesk, a fictional company. Other projects are risk registers for several different industries.
 
 ## Projects (in progress)
 
