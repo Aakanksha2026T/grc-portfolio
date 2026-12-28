@@ -1,8 +1,8 @@
 # Asset Inventory - NimbusDesk S.L.
 
-**Organization:** NimbusDesk S.L., Zaragoza, Spain
-**Framework:** ISO 27005 (Risk Assessment Method)
-**Date:** December 2026
+**Organization:** NimbusDesk S.L., Zaragoza, Spain<br>
+**Framework:** ISO 27005 (Risk Assessment Method)<br>
+**Date:** December 2026<br>
 **Author:** Aakanksha
 
 ## 1. About the Company
